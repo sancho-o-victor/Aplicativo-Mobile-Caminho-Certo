@@ -15,8 +15,10 @@
     "ios": {
       "supportsTablet": true,
       "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "Permitir que o aplicativo acesse sua localização para centralizar o mapa e fornecer rotas."
-      }
+        "NSLocationWhenInUseUsageDescription": "Permitir que o aplicativo acesse sua localização para centralizar o mapa e fornecer rotas.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.sanchinho.caminhocertonovo"
     },
     "android": {
       "adaptiveIcon": {
@@ -37,6 +39,9 @@
       "eas": {
         "projectId": "19807052-b89f-408f-a30e-07b3bcc98d91"
       }
-    }
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }

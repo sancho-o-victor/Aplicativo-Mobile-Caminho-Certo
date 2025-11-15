@@ -24,7 +24,7 @@ export default function SplashScreen() {
 
     return (
         <View style={styles.container}>
-            <StatusBar backgroundColor="#FFAE00" barStyle="light-content" />
+            <StatusBar backgroundColor="#FF8C00" barStyle="light-content" />
             <Image
                 // Caminho Relativo Corrigido: (Screen <- navigation <- src <- assets)
                 source={require('../../assets/Icone-Caminho-Certo.png')}
